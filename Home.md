@@ -1,1 +1,1 @@
-Please visit our official documentation at http://docs.basex.org
+Please visit our official documentation at [[http://docs.basex.org]].
