@@ -1,1 +1,1 @@
-Welcome to the BaseX wiki!
+Please visit our official documentation at http://docs.basex.org
